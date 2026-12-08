@@ -23,7 +23,7 @@
 
 <!-- GIF de Gilgamesh a ancho completo -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/TheKingNoir/TheKingNoir/main/gilgamesh.gif" width="100%" alt="Gilgamesh programando" />
+  <img src="https://github.com/user-attachments/assets/a8424e3d-f495-4e9b-bfab-9394559afc7e" width="100%" alt="Gilgamesh programando" />
 </p>
 
 ### ⚡ Sobre mí
