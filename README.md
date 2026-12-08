@@ -1,6 +1,6 @@
 <!-- Banner animado superior -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:004e92,100:00d2ff&height=210&section=header&text=Nøir&fontSize=75&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=TheKingNoir%20|%20Bot%20&%20Web%20Developer&descAlignY=62&descSize=18" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:004e92,100:00d2ff&height=210&section=header&text=Nøir&fontSize=75&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=TheKingNoir%20|%20Bot%20%26%20Web%20Developer&descAlignY=62&descSize=18" width="100%"/>
 </p>
 
 <!-- Texto animado estilo máquina de escribir -->
@@ -23,7 +23,7 @@
 
 <!-- GIF de Gilgamesh a ancho completo -->
 <p align="center">
-  <img src="./gilgamesh.gif" width="100%" alt="Gilgamesh programando" />
+  <img src="https://raw.githubusercontent.com/TheKingNoir/TheKingNoir/main/gilgamesh.gif" width="100%" alt="Gilgamesh programando" />
 </p>
 
 ### ⚡ Sobre mí
@@ -43,29 +43,10 @@
 
 ---
 
-### 🏆 Trofeos de GitHub
-
-<p align="center">
-  <a href="https://github.com/TheKingNoir">
-    <img src="https://github-profile-trophy.vercel.app/?username=TheKingNoir&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1&column=6" alt="Trofeos" />
-  </a>
-</p>
-
----
-
-### 📊 Estadísticas y Actividad
-
-<p align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=TheKingNoir&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d2ff&icon_color=00d2ff"/>
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TheKingNoir&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d2ff"/>
-</p>
+### 🔥 Racha de GitHub
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=TheKingNoir&theme=tokyonight&hide_border=true&background=0d1117&ring=00d2ff&fire=00d2ff&currStreakLabel=00d2ff" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=TheKingNoir&bg_color=0d1117&color=00d2ff&line=00d2ff&point=ffffff&area=true&hide_border=true" width="100%" />
 </p>
 
 ---
