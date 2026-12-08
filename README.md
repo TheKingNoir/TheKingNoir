@@ -1,7 +1,10 @@
-<!-- Banner animado superior -->
+<!-- Foto de perfil redonda y Título -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:004e92,100:00d2ff&height=210&section=header&text=Nøir&fontSize=75&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=TheKingNoir%20|%20Bot%20%26%20Web%20Developer&descAlignY=62&descSize=18" width="100%"/>
+  <img src="https://wsrv.nl/?url=avatars.githubusercontent.com/u/186195477&w=160&h=160&fit=cover&mask=circle" width="160" height="160" alt="Nøir" />
 </p>
+
+<h1 align="center">Nøir</h1>
+<p align="center"><b>TheKingNoir | Bot & Web Developer</b></p>
 
 <!-- Texto animado estilo máquina de escribir -->
 <p align="center">
