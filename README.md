@@ -21,7 +21,10 @@
   </a>
 </p>
 
----
+<!-- GIF de Gilgamesh a ancho completo -->
+<p align="center">
+  <img src="./gilgamesh.gif" width="100%" alt="Gilgamesh programando" />
+</p>
 
 ### ⚡ Sobre mí
 
