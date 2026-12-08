@@ -57,6 +57,8 @@
 ### 🐍 Contribuciones
 
 <p align="center">
+  <img src="https://tenor.com/pHITHsbJyX0.gif" width="120" alt="Saltando sobre contribuciones" />
+  <br />
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheKingNoir/TheKingNoir/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TheKingNoir/TheKingNoir/output/github-contribution-grid-snake.svg" />
@@ -64,7 +66,7 @@
   </picture>
 </p>
 
-<!-- Banner animado inferior -->
+<!-- GIF de cierre -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d2ff,50:004e92,100:0d1117&height=120&section=footer" width="100%"/>
+  <img src="https://tenor.com/bYv7r.gif" width="100%" alt="Cierre pixel art" />
 </p>
